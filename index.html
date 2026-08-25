@@ -1,0 +1,97 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>SXPIENS · Programa Especial</title>
+<style>
+:root{--ink:#171a18;--muted:#69716d;--paper:#f7f8f5;--line:#e5e9e3;--green:#1d7059;--green2:#e9f5ef;--dark:#14221d}
+*{box-sizing:border-box} body{margin:0;font-family:Inter,system-ui,-apple-system,BlinkMacSystemFont,"Segoe UI",sans-serif;color:var(--ink);background:var(--paper);line-height:1.45}
+.wrap{width:min(980px,calc(100% - 28px));margin:auto} header{padding:22px 0;border-bottom:1px solid var(--line)}
+.brand{font-size:.78rem;font-weight:950;letter-spacing:.14em;text-transform:uppercase}.brand span{color:var(--green)}
+.hero{padding:52px 0 30px}.kicker{display:inline-block;padding:7px 11px;border-radius:999px;background:var(--green2);color:var(--green);font-size:.7rem;font-weight:900;letter-spacing:.08em;text-transform:uppercase}
+h1{max-width:780px;font-size:clamp(2.5rem,6vw,4.8rem);line-height:.98;letter-spacing:-.055em;margin:16px 0}.lead{max-width:740px;color:var(--muted);font-size:1.08rem;margin:0 0 22px}
+.cause{max-width:820px;background:#fff;border:1px solid var(--line);border-left:5px solid var(--green);border-radius:16px;padding:15px 17px}.cause strong{display:block;margin-bottom:3px}.cause p{margin:0;color:var(--muted);font-size:.87rem}
+section{padding:32px 0} h2{font-size:clamp(1.55rem,3vw,2.2rem);letter-spacing:-.035em;margin:0 0 8px}.sub{color:var(--muted);max-width:720px;margin:0 0 20px}
+.annual{background:linear-gradient(145deg,#13251e,#1e7059);color:#fff;border-radius:30px;padding:30px;box-shadow:0 22px 65px rgba(29,112,89,.16)}
+.annual-top{display:grid;grid-template-columns:1.15fr .85fr;gap:26px}.annual small{color:#bcd5cb;font-weight:900;letter-spacing:.11em;text-transform:uppercase;font-size:.7rem}
+.annual h3{font-size:2rem;margin:7px 0 6px;letter-spacing:-.035em}.annual p{color:#d2ddd8;margin:0}.price{font-size:3.6rem;font-weight:950;letter-spacing:-.06em;line-height:1}.price span{font-size:.9rem;font-weight:700;letter-spacing:0;color:#c9d7d1}
+.delta{margin-top:12px;padding:13px 14px;border-radius:16px;background:rgba(255,255,255,.09);border:1px solid rgba(255,255,255,.12);font-size:.88rem;color:#f1f7f4}
+.annual-grid{display:grid;grid-template-columns:repeat(3,1fr);gap:12px;margin-top:24px}.metric{padding:18px;border-radius:18px;background:rgba(255,255,255,.08);border:1px solid rgba(255,255,255,.1)}
+.metric b{display:block;font-size:1.65rem;margin-bottom:3px}.metric span{font-size:.8rem;color:#c8d7d1}.flex{margin-top:14px;padding:15px 16px;border-radius:18px;background:#fff;color:var(--ink)}
+.flex b{color:var(--green)}.flex p{color:var(--muted);font-size:.86rem;margin:3px 0 0}
+.key-compare{margin-top:18px;background:#fff;border:1px solid var(--line);border-radius:22px;padding:22px}.key-compare h3{margin:0 0 14px;font-size:1.15rem}
+.step{display:grid;grid-template-columns:130px 1fr;gap:16px;padding:12px 0;border-bottom:1px solid var(--line)}.step:last-child{border-bottom:0}.step p{margin:0;color:var(--muted);font-size:.88rem}.em{color:var(--green);font-weight:850}
+.alternatives{display:grid;grid-template-columns:1fr 1fr;gap:14px}.alt{background:#fff;border:1px solid var(--line);border-radius:22px;padding:22px}
+.alt small{text-transform:uppercase;color:var(--muted);font-size:.68rem;font-weight:900;letter-spacing:.1em}.alt-price{font-size:2.35rem;font-weight:950;letter-spacing:-.05em;margin:8px 0 2px}.alt h3{margin:0 0 7px;font-size:1.15rem}.alt p{color:var(--muted);font-size:.86rem;margin:0}
+.alt ul{list-style:none;padding:0;margin:15px 0 0}.alt li{padding:7px 0;border-bottom:1px solid #f0f1ed;font-size:.85rem}.alt li:last-child{border-bottom:0}.dot{color:var(--green);font-weight:900;margin-right:7px}
+.innovation{display:grid;grid-template-columns:1fr 1fr;gap:14px}.info{background:#fff;border:1px solid var(--line);border-radius:22px;padding:22px}.info.dark{background:var(--dark);color:#fff;border:0}.info p{color:var(--muted);font-size:.9rem;margin-bottom:0}.info.dark p{color:#c4d0cb}
+.chips{display:flex;flex-wrap:wrap;gap:7px;margin-top:14px}.chip{padding:6px 9px;border-radius:999px;background:rgba(255,255,255,.08);border:1px solid rgba(255,255,255,.1);font-size:.72rem;font-weight:800}
+footer{padding:25px 0 35px;border-top:1px solid var(--line);color:var(--muted);font-size:.74rem}
+@media(max-width:760px){.annual-top,.innovation,.alternatives{grid-template-columns:1fr}.annual-grid{grid-template-columns:1fr}.step{grid-template-columns:1fr;gap:3px}.annual{border-radius:22px}}
+</style>
+</head>
+<body>
+<header><div class="wrap"><div class="brand">SXPIENS <span>PERFORMANCE</span></div></div></header>
+<main class="wrap">
+<section class="hero">
+<span class="kicker">Programa especial 2026</span>
+<h1>Elige cuánto seguimiento necesitas.</h1>
+<p class="lead">Puedes continuar con consultas tradicionales o elegir un acompañamiento anual pensado para mantener continuidad, probar estrategias y adaptar la nutrición conforme cambian el entrenamiento y los síntomas.</p>
+<div class="cause"><strong>Una edición excepcional con un propósito adicional.</strong><p>Esta tarifa especial también busca generar recursos para continuar desarrollando proyectos de investigación e innovación en salud intestinal, dolor, inflamación percibida, recuperación y rendimiento. La atención clínica y cualquier futura investigación se manejan por separado; ningún dato se utiliza sin consentimiento específico.</p></div>
+</section>
+
+<section>
+<span class="kicker">La opción con mayor beneficio</span>
+<h2 style="margin-top:12px">Acompañamiento anual</h2>
+<p class="sub">En lugar de comprar solamente más consultas, el programa anual abre tres tipos distintos de seguimiento.</p>
+
+<article class="annual">
+<div class="annual-top">
+<div>
+<small>SXPIENS Performance Annual · 12 meses</small>
+<h3>Un año para observar, ajustar y evolucionar.</h3>
+<p>Nutrición clínica-deportiva + entrenamiento intestinal + evaluaciones flexibles con InBody.</p>
+</div>
+<div>
+<div class="price">$5,000 <span>MXN / año</span></div>
+<div class="delta">Frente al paquete de 6 consultas por $3,000, son <b>$2,000 adicionales</b> por <b>2 consultas completas más + 3 entrenamientos intestinales + 3 sesiones flexibles con InBody.</b></div>
+</div>
+</div>
+
+<div class="annual-grid">
+<div class="metric"><b>8</b><span>consultas nutricionales completas</span></div>
+<div class="metric"><b>3</b><span>sesiones de entrenamiento intestinal</span></div>
+<div class="metric"><b>3</b><span>sesiones flexibles con InBody</span></div>
+</div>
+
+<div class="flex"><b>Las 3 sesiones flexibles no se pierden.</b><p>Pueden utilizarse para el paciente, regalarse a un familiar o amigo, o convertirse en check-ins adicionales para el propio paciente.</p></div>
+</article>
+
+<div class="key-compare">
+<h3>La comparación que realmente importa</h3>
+<div class="step"><b>$1,500</b><p><span class="em">3 consultas.</span> Para continuar exactamente con el formato habitual.</p></div>
+<div class="step"><b>$3,000</b><p><span class="em">6 consultas.</span> El mismo modelo, pero con un periodo más largo de seguimiento.</p></div>
+<div class="step"><b>$5,000</b><p><span class="em">Un programa diferente:</span> 8 consultas + 3 entrenamientos intestinales + 3 sesiones flexibles con InBody + continuidad durante 12 meses.</p></div>
+</div>
+</section>
+
+<section>
+<h2>¿Prefieres solamente consultas?</h2>
+<p class="sub">Las opciones tradicionales siguen disponibles. No es necesario contratar la anualidad.</p>
+<div class="alternatives">
+<article class="alt"><small>Formato habitual</small><div class="alt-price">$1,500</div><h3>3 consultas</h3><p>Para trabajar por ciclos cortos y volver a contratar cuando lo necesites.</p><ul><li><span class="dot">✓</span>3 consultas completas</li><li><span class="dot">✓</span>Evaluación y ajustes</li><li><span class="dot">✓</span>Menú, porciones y seguimiento habitual</li></ul></article>
+<article class="alt"><small>Seguimiento extendido</small><div class="alt-price">$3,000</div><h3>6 consultas</h3><p>Para quien quiere más continuidad, pero todavía prefiere pagar únicamente por consultas.</p><ul><li><span class="dot">✓</span>6 consultas completas</li><li><span class="dot">✓</span>Mayor continuidad en el tiempo</li><li><span class="dot">✓</span>Mismo valor habitual de $500 por consulta</li></ul></article>
+</div>
+</section>
+
+<section>
+<div class="innovation">
+<article class="info dark"><span class="kicker" style="background:rgba(255,255,255,.08);color:#fff">Búsqueda constante</span><h2 style="margin-top:13px">No queremos quedarnos con la misma respuesta todo el año.</h2><p>Una parte del acompañamiento consiste en revisar nueva información y herramientas relacionadas con fibromialgia, salud intestinal, dolor, recuperación y nutrición deportiva, y valorar si realmente tienen utilidad para el caso.</p><div class="chips"><span class="chip">Fibromialgia</span><span class="chip">Dolor</span><span class="chip">Intestino</span><span class="chip">Recuperación</span><span class="chip">Rendimiento</span></div></article>
+<article class="info"><h2>¿Qué buscamos?</h2><p>No prometer curas ni perseguir cada novedad. Buscamos entender mejor qué variables modificables —alimentación, tolerancia gastrointestinal, sueño, recuperación y organización del entrenamiento— pueden ayudar al paciente a funcionar mejor, y actualizar la estrategia cuando exista información útil.</p></article>
+</div>
+</section>
+</main>
+<footer><div class="wrap">SXPIENS Performance · Programa especial 2026. La atención nutricional complementa, pero no sustituye, la evaluación médica de fibromialgia, dolor persistente u otras condiciones clínicas.</div></footer>
+</body>
+</html>
